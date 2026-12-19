@@ -1,5 +1,5 @@
 {% set name = "jupyter-repo2docker" %}
-{% set version = "2025.12.0" %}
+{% set version = "2026.12.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/jupyter_repo2docker-{{ version }}.tar.gz
-  sha256: 64571ba5e1d04845eeb4fa9823bae681402e706afb29f966d5ddeb272d60d0cf
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/jupyter_repo2docker-{{ version }}.tar.gz
+  sha256: c5b7a389b1976f9d949ab57aaff97c364a8284cfb1b501edd0f0a315707dac0b
 
 build:
   entry_points:
