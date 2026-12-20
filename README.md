@@ -3,11 +3,15 @@ About jupyter-repo2docker-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/jupyter-repo2docker-feedstock/blob/main/LICENSE.txt)
 
-Home: https://repo2docker.readthedocs.io/en/latest/
+Home: https://repo2docker.readthedocs.io/
 
 Package license: BSD-3-Clause
 
-Summary: Repo2docker: Turn code repositories into Jupyter enabled Docker Images
+Summary: repo2docker: Turn code repositories into Jupyter enabled Docker Images
+
+Development: https://github.com/jupyterhub/repo2docker
+
+Documentation: https://repo2docker.readthedocs.io/
 
 Current build status
 ====================
